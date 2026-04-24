@@ -1,0 +1,6 @@
+#f7f4f0
+#292523
+#DDD6CC - LINES
+
+Cormorant Garamond - TITLE FONT FAMILY
+Inter - PARAGRAPH FONT FAMILY
